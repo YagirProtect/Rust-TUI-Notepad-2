@@ -15,7 +15,17 @@ python tools/check_docs.py
 python -m unittest discover -s tools/tests
 ```
 
-With StyLua installed:
+Install StyLua with Lua 5.4 support, matching CI:
+
+```sh
+cargo install stylua --version 2.7.0 --locked --features lua54
+```
+
+The `lua54` feature is required: a default Cargo installation supports only Lua 5.1,
+so it cannot read the repository's `syntax = "Lua54"` configuration. See
+[StyLua's installation instructions](https://github.com/JohnnyMorganz/StyLua/tree/v2.7.0#from-cratesio).
+
+Then run:
 
 ```sh
 stylua --check --verify lua lua_api plugins examples src/app/tests src/plugins_system/lua_bridge/tests

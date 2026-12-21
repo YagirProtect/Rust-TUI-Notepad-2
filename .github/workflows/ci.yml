@@ -39,7 +39,7 @@ jobs:
       - name: Install Rust
         run: rustup toolchain install stable --profile minimal
       - name: Install Lua formatter
-        run: cargo +stable install stylua --version 2.7.0 --locked
+        run: cargo +stable install stylua --version 2.7.0 --locked --features lua54
       - name: Check Lua formatting and syntax preservation
         run: stylua --check --verify lua lua_api plugins examples src/app/tests src/plugins_system/lua_bridge/tests
       - name: Check documentation
