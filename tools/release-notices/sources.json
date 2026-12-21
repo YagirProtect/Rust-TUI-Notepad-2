@@ -1,0 +1,37 @@
+[
+  {
+    "package": "clipboard-win",
+    "version": "5.5.0",
+    "commit": "a71229f8eab05000491982a0e6b4b3e66b3e0c6c",
+    "source": "https://raw.githubusercontent.com/DoumanAsh/clipboard-win/a71229f8eab05000491982a0e6b4b3e66b3e0c6c/LICENSE",
+    "file": "clipboard-win-5.5.0/LICENSE"
+  },
+  {
+    "package": "mlua-sys",
+    "version": "0.14.0",
+    "commit": "cbd45a79ffdcf424314eaf43b51dcb6807ef5297",
+    "source": "https://raw.githubusercontent.com/mlua-rs/mlua/cbd45a79ffdcf424314eaf43b51dcb6807ef5297/LICENSE",
+    "file": "mlua-sys-0.14.0/LICENSE"
+  },
+  {
+    "package": "ratatui-termina",
+    "version": "0.1.0",
+    "commit": "e665c36cb14752a61cd777fbd06dbef8474f2add",
+    "source": "https://raw.githubusercontent.com/ratatui/ratatui/e665c36cb14752a61cd777fbd06dbef8474f2add/LICENSE",
+    "file": "ratatui-termina-0.1.0/LICENSE"
+  },
+  {
+    "package": "vtparse",
+    "version": "0.6.2",
+    "commit": "edeae72b5fc55c7fa4aa1d08bbefd08c5493f757",
+    "source": "https://raw.githubusercontent.com/wez/wezterm/edeae72b5fc55c7fa4aa1d08bbefd08c5493f757/LICENSE.md",
+    "file": "vtparse-0.6.2/LICENSE.md"
+  },
+  {
+    "package": "wezterm-input-types",
+    "version": "0.1.0",
+    "commit": "d5ca5509b95edc31291ba29bd1fcbf3f0b12c92d",
+    "source": "https://raw.githubusercontent.com/wez/wezterm/d5ca5509b95edc31291ba29bd1fcbf3f0b12c92d/LICENSE.md",
+    "file": "wezterm-input-types-0.1.0/LICENSE.md"
+  }
+]

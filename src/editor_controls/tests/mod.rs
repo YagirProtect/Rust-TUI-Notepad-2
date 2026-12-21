@@ -1,0 +1,13 @@
+mod clipboard_tests;
+mod decoration_tests;
+mod editor_controls_tests;
+mod editor_input_tests;
+mod editor_selection_tests;
+mod generated_editor_tests;
+mod lifecycle_tests;
+mod line_number_tests;
+mod replacement_tests;
+mod scrolling_tests;
+mod selection_request_tests;
+mod support;
+mod word_selection_tests;

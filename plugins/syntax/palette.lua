@@ -1,0 +1,15 @@
+return {
+    keyword = { r = 198, g = 145, b = 225 },
+    region = { r = 176, g = 138, b = 159 },
+    string = { r = 166, g = 207, b = 142 },
+    comment = { r = 121, g = 139, b = 115 },
+    number = { r = 225, g = 177, b = 117 },
+    type = { r = 225, g = 205, b = 139 },
+    interface = { r = 195, g = 183, b = 128 },
+    class = { r = 128, g = 192, b = 151 },
+    property = { r = 140, g = 197, b = 230 },
+    tag = { r = 224, g = 147, b = 161 },
+    attribute = { r = 140, g = 197, b = 230 },
+    section = { r = 225, g = 205, b = 139 },
+    variable = { r = 130, g = 202, b = 190 },
+}

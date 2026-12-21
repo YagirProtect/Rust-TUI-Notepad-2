@@ -1,0 +1,1 @@
+{ "name": "Forms example", "version": "0.1.0", "description": "A settings window made of ordinary controls. Requires default.", "settings": { "name": "Reader", "enabled": true } }

@@ -1,0 +1,5 @@
+{
+  "name": "Bad Apple",
+  "version": "0.1.0",
+  "description": "ASCII animation in a generated editor tab. Requires default; frames are downloaded separately."
+}

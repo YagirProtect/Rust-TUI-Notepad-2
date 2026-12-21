@@ -1,0 +1,8 @@
+{
+  "name": "Syntax Delimiters",
+  "version": "0.1.0",
+  "description": "Colored delimiter pairs with a configurable cycling palette.",
+  "settings": {
+    "palette": "#FFD166, #62D9FF, #FF7FC8, #9DE36F, #BDA2FF, #FF9E64"
+  }
+}

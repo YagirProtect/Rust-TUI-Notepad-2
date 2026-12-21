@@ -1,0 +1,5 @@
+{
+  "name": "Default",
+  "version": "0.1.0",
+  "description": "The default editor interface: menus, document tabs, settings, and status bar."
+}

@@ -1,0 +1,20 @@
+{
+  "plugins": [
+    {
+      "folder": "default",
+      "enabled": true
+    },
+    {
+      "folder": "syntax",
+      "enabled": true
+    },
+    {
+      "folder": "syntax_delimiters",
+      "enabled": true
+    },
+    {
+      "folder": "error_demo",
+      "enabled": false
+    }
+  ]
+}

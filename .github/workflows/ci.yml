@@ -1,0 +1,48 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  rust:
+    name: Rust (${{ matrix.os }})
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, ubuntu-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v6
+      - name: Install Rust
+        run: rustup toolchain install stable --profile minimal --component clippy,rustfmt
+      - name: Check formatting
+        run: cargo +stable fmt --all -- --check
+      - name: Lint
+        run: cargo +stable clippy --locked --all-targets -- -D warnings
+      - name: Test
+        run: cargo +stable test --locked --all-targets
+      - name: Build
+        run: cargo +stable build --locked --bins
+
+  documentation:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+      - name: Install Rust
+        run: rustup toolchain install stable --profile minimal
+      - name: Install Lua formatter
+        run: cargo +stable install stylua --version 2.7.0 --locked
+      - name: Check Lua formatting and syntax preservation
+        run: stylua --check --verify lua lua_api plugins examples src/app/tests src/plugins_system/lua_bridge/tests
+      - name: Check documentation
+        run: python tools/check_docs.py
+      - name: Test documentation and packaging tools
+        run: python -m unittest discover -s tools/tests

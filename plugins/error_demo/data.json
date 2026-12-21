@@ -1,0 +1,8 @@
+{
+  "name": "Error Demo",
+  "version": "0.1.0",
+  "description": "Intentional Lua errors for inspecting logs and testing recovery. Open the Error Demo tab; startup failure is optional.",
+  "settings": {
+    "fail_on_startup": false
+  }
+}

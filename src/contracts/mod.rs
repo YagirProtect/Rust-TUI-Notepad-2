@@ -1,0 +1,72 @@
+//! Neutral UI commands, events, and snapshots passed across subsystem boundaries.
+
+mod c_editor_input;
+mod c_editor_input_change;
+mod c_editor_selection_span;
+mod c_text_edit;
+mod e_editor_input_kind;
+pub(crate) use c_editor_input::EditorInput;
+pub(crate) use c_editor_input_change::EditorInputChange;
+pub(crate) use c_text_edit::TextEdit;
+pub(crate) use e_editor_input_kind::EditorInputKind;
+mod c_document_search_result;
+mod c_document_snapshot;
+pub(crate) use c_document_search_result::DocumentSearchResult;
+mod c_editor_text_span;
+mod c_text_decoration;
+pub(crate) use c_document_snapshot::DocumentSnapshot;
+pub use c_editor_text_span::EditorTextSpan;
+pub use c_text_decoration::TextDecoration;
+mod c_editor_snapshot;
+mod e_ui_pointer_kind;
+pub use e_ui_pointer_kind::UiPointerKind;
+mod c_ui_layout_snapshot;
+pub use c_ui_layout_snapshot::UiLayoutSnapshot;
+mod c_scroll_extent;
+mod c_scroll_metrics;
+mod c_scroll_viewport;
+mod c_scrollbar_snapshot;
+mod e_scroll_orientation;
+mod e_ui_color;
+pub mod e_ui_command;
+mod e_ui_content;
+pub mod e_ui_event;
+mod e_ui_horizontal_align;
+mod e_ui_parent;
+mod e_ui_position;
+mod e_ui_region;
+mod e_ui_size;
+mod e_ui_vertical_align;
+mod ui_layout;
+pub mod ui_node;
+mod ui_style;
+
+pub use c_editor_selection_span::EditorSelectionSpan;
+pub use c_editor_snapshot::EditorSnapshot;
+pub(crate) use c_editor_snapshot::editor_gutter_width;
+pub use c_scroll_extent::ScrollExtent;
+pub use c_scroll_metrics::ScrollMetrics;
+pub use c_scroll_viewport::ScrollViewport;
+pub use c_scrollbar_snapshot::ScrollBarSnapshot;
+pub use e_scroll_orientation::ScrollOrientation;
+pub use e_ui_color::UiColor;
+pub use e_ui_command::UiCommand;
+pub use e_ui_content::UiContent;
+pub use e_ui_event::UiEvent;
+pub use e_ui_horizontal_align::UiHorizontalAlign;
+pub use e_ui_parent::UiParent;
+pub use e_ui_position::{UiPlacement, UiPosition};
+pub use e_ui_region::UiRegion;
+pub use e_ui_size::UiSize;
+pub use e_ui_vertical_align::UiVerticalAlign;
+pub use ui_layout::UiLayout;
+pub use ui_node::{UiNode, UiNodeId};
+pub use ui_style::UiStyle;
+
+#[cfg(test)]
+mod tests;
+
+mod c_key_chord;
+mod e_key;
+pub(crate) use c_key_chord::KeyChord;
+pub(crate) use e_key::Key;
