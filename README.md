@@ -58,8 +58,9 @@ Plugin activation and order take effect after restart. Plugins execute trusted c
 with access to local files and OS facilities: execution limits are recovery aids,
 not a sandbox. Install plugins only from sources you trust.
 
-Settings and media are local data and are excluded from release archives. The optional
-Bad Apple example is separate from installed plugins and does not ship frames or video.
+Local settings and media are excluded from release archives. The optional Bad Apple
+example is separate from installed plugins. Its ready-to-play ASCII frames are included
+in the source repository; binary release archives omit them. No video file is included.
 See [third-party notices](THIRD_PARTY.md).
 
 ## License

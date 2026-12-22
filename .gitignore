@@ -15,6 +15,5 @@
 __pycache__/
 *.pyc
 
-/examples/plugins/bad_apple/frames.txt
 /examples/plugins/bad_apple/frames.download
 /examples/plugins/bad_apple/badapple.mp4

@@ -13,12 +13,14 @@ their provenance are kept in `tools/release-notices` in the source tree. The arc
 
 ## Bad Apple demonstration
 
-The optional example can download ASCII frames from
-[trung-kieen/bad-apple-ascii](https://github.com/trung-kieen/bad-apple-ascii).
+The optional example includes concatenated ASCII frames from
+[trung-kieen/bad-apple-ascii](https://github.com/trung-kieen/bad-apple-ascii/tree/6c065549ffc925799e85d7cf6dfb4c375d297c24).
+The optional downloader can recreate the bundled file from that pinned revision.
 The source repository's availability does not grant a blanket license to the original
 animation, music, or converted frames. No rights to those works are asserted here.
-The frames and a user-supplied `badapple.mp4` are excluded from source-control defaults
-and release packages. Users are responsible for obtaining any media they use lawfully.
+The project's MIT license does not relicense these third-party frames. Binary release
+packages exclude the frame dataset. No MP4 or music file is included in the repository
+or release packages. Users are responsible for obtaining any additional media they use lawfully.
 
 ## Tools and icon
 

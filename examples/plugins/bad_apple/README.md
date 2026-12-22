@@ -11,27 +11,36 @@ feature and has no active video-player integration or plugin settings.
 
 1. Copy this folder to the application's `plugins/bad_apple` directory.
 2. Ensure `default` is enabled earlier in `plugins/init.json`.
-3. Obtain frames separately, then enable `bad_apple` and restart.
+3. Enable `bad_apple` and restart. The repository includes the ready-to-play `frames.txt`.
 
-The optional downloader runs from the installed folder:
+No network access or standalone Lua interpreter is needed for playback.
+Binary release archives omit the frame dataset; when using one, copy `frames.txt`
+from this repository into the installed plugin folder.
+
+## Rebuild the frame file (optional)
+
+The included PowerShell script can recreate `frames.txt` if it is missing or damaged.
+Run it from the installed folder:
 
 ```powershell
 powershell -File plugins/bad_apple/download_frames.ps1
 ```
 
 It downloads a pinned revision of the frame source, validates frame names/count/byte
-length, and concatenates them into `frames.txt`. A standalone Lua interpreter is not
-needed. The downloader requires network access; normal playback does not. Frames and
-media are not shipped in source/release archives. Review [third-party notices](../../../THIRD_PARTY.md).
+length, and concatenates them into `frames.txt`. Only this optional step requires network
+access. Review [third-party notices](../../../THIRD_PARTY.md) for the frame source and attribution.
 
 ## Files and frame format
 
 - `plugin.lua`: playback state, host tab, frame selection, output updates, and teardown.
 - `data.json`: example name/version/description.
 - `download_frames.ps1`: optional frame preparation tool.
-- `frames.txt`: local downloaded data, ignored by Git.
+- `frames.txt`: bundled frame data, preserved byte-for-byte by Git.
 
 Frames contain 96 ASCII columns and 36 LF-terminated rows: 3,492 bytes per frame.
+The bundled file has 6,572 frames (22,949,424 bytes). Do not convert it to CRLF or add a BOM;
+frame seeking depends on the exact byte layout. The repository's `.gitattributes` disables
+Git text conversion for this file on every platform.
 Playback targets 30 FPS. The frame file must be nonempty and its size divisible by
 that byte count. Resource paths resolve against the installed application root,
 not the directory from which a user launched the editor.

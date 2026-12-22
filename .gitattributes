@@ -1,0 +1,2 @@
+# Frame padding and LF bytes are significant; treat this dataset as a binary asset.
+examples/plugins/bad_apple/frames.txt -text -diff -whitespace
