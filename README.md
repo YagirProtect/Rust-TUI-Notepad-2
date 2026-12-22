@@ -10,6 +10,8 @@ integration. Desktop behavior still needs interactive checks on those systems.
 
 ![Application icon](assets/icon.svg)
 
+![Application screen](assets/Screenshot_1.png)
+
 ## Features
 
 - Multiple documents, draggable tabs, overflow menus, and independent editor views.
